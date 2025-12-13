@@ -4,3 +4,6 @@ c = x + y
 
 def add(a,b):
     return(a+b)
+
+def sum(x,y):
+    return x-y
